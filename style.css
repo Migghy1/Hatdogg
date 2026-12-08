@@ -19,7 +19,7 @@ a { color: inherit; }
 .hero-title-wrap { position: relative; z-index: 1; margin-top: 48px; }
 .eyebrow, .section-kicker, .card-number, .art-caption { font-size: 10px; letter-spacing: .12em; font-weight: 700; }
 .eyebrow { margin: 0 0 0 5px; }
-.hero-title { font-family: "Space Grotesk", sans-serif; font-size: clamp(90px, 16.7vw, 238px); line-height: .82; letter-spacing: -.095em; font-weight: 700; margin: 0 0 0 -13px; white-space: nowrap; }
+.hero-title { font-family: "Space Grotesk", sans-serif; font-size: clamp(75px, 13vw, 185px); line-height: .82; letter-spacing: -.095em; font-weight: 700; margin: 0 0 0 -13px; white-space: nowrap; }
 .title-dot, .projects-top h2 span, .contact h2 span { color: #a6aa35; }
 .hero-copy { position: absolute; z-index: 3; top: 38%; width: 220px; font-size: 13px; line-height: 1.6; }
 .hero-copy-left { left: 5.3%; }
