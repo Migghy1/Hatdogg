@@ -10,8 +10,8 @@
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
 body { margin: 0; background: #e8e8eb; color: var(--ink); font-family: "DM Sans", Arial, sans-serif; }
 a { color: inherit; }
-.site-shell { width: min(1440px, calc(100% - 48px)); margin: 0 auto; background: var(--paper); overflow: hidden; }
-.hero { min-height: 760px; height: min(900px, 94vh); position: relative; background: var(--cream); padding: 30px 5.2% 26px; overflow: hidden; }
+.site-shell { width: 100%; max-width: none; margin: 0; background: var(--paper); overflow: hidden; }
+.hero { min-height: 700px; height: 100vh; position: relative; background: var(--cream); padding: 30px 5.2% 26px; overflow: hidden; }
 .nav-pill { position: relative; z-index: 5; margin: 0 auto; width: fit-content; display: flex; align-items: center; gap: 4px; padding: 5px; border-radius: 40px; background: var(--ink); color: white; }
 .nav-pill a { text-decoration: none; font-size: 12px; padding: 10px 17px; border-radius: 30px; transition: .2s ease; }
 .nav-pill a:hover, .nav-pill a.active { background: white; color: var(--ink); }
