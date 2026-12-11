@@ -25,14 +25,7 @@ a { color: inherit; }
 .hero-copy-left { left: 5.3%; }
 .hero-copy-right { right: 5.3%; text-align: right; }
 .portrait { position: relative; overflow: hidden; background: linear-gradient(145deg,#e4e4d7,#c5c9b8); }
-.portrait-hero { position: absolute; z-index: 2; width: min(42%, 470px); height: 54%; bottom: 0; left: 50%; transform: translateX(-50%); background: transparent; }
-.portrait-halo { position: absolute; width: 75%; height: 80%; left: 12%; bottom: -5%; border-radius: 50% 50% 5% 5%; background: linear-gradient(140deg,#d7d8c9,#aeb4a4); }
-.portrait-head { position: absolute; z-index: 2; width: 35%; height: 42%; left: 33%; top: 10%; border-radius: 46% 48% 43% 44%; background: linear-gradient(110deg,#b97850,#e0ad83 55%,#9b6046); box-shadow: inset -10px 0 0 rgba(80,43,28,.12); }
-.portrait-head:before { content:""; position:absolute; left:-4%; top:-12%; width:108%; height:42%; border-radius:55% 55% 20% 20%; background:#29231f; transform:rotate(-5deg); }
-.portrait-head:after { content:""; position:absolute; left:5%; top:48%; width:90%; height:5%; border-top:2px solid rgba(30,25,22,.7); border-bottom:1px solid rgba(30,25,22,.4); }
-.portrait-neck { position:absolute; z-index:1; left:44%; top:47%; width:15%; height:19%; background:#bd805b; }
-.portrait-body { position:absolute; z-index:3; bottom:-13%; left:14%; width:75%; height:54%; border-radius:45% 45% 0 0; background:linear-gradient(90deg,#77644c,#b49a72 48%,#6c5945); }
-.portrait-body:before { content:""; position:absolute; left:43%; top:0; height:100%; border-left:2px solid rgba(35,30,23,.3); }
+
 .portrait-label { position:absolute; z-index:4; bottom:18%; left:50%; transform:translateX(-50%); color:rgba(255,255,255,.9); font-size:10px; letter-spacing:.17em; text-align:center; font-weight:700; }
 .portrait-label span { font-size:8px; }
 .hero-bottom { position:absolute; z-index:4; bottom:24px; left:5.3%; right:5.3%; display:flex; justify-content:space-between; font-size:11px; }
@@ -44,10 +37,7 @@ a { color: inherit; }
 .about-note { margin-top:32px; color:var(--muted); font-size:13px; }
 .about-content { max-width:500px; justify-self:end; }
 .portrait-about { height:330px; border-radius:18px; margin-bottom:25px; }
-.portrait-about .portrait-halo { width:80%; left:10%; }
-.portrait-about .portrait-head { top:10%; }
-.portrait-about .portrait-body { bottom:-18%; }
-.portrait-about .portrait-label { color:#fff; }
+
 .about-content p { color:#55554f; font-size:14px; line-height:1.8; }
 .about-content strong { color:var(--ink); }
 .text-link { display:inline-flex; gap:25px; margin-top:12px; padding-bottom:7px; border-bottom:1px solid var(--ink); text-decoration:none; font-size:13px; font-weight:700; }
