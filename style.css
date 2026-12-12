@@ -199,7 +199,7 @@ footer { display:flex; justify-content:space-between; padding:18px 7%; backgroun
   border-radius: 18px;
 }
 
-.portrait-hero .portrait-image {
+.portrait-hero .portrait-photo {
   display: block;
   width: 100%;
   height: 100%;
