@@ -281,7 +281,52 @@ a.project-card:hover .project-arrow {
   border-color: var(--lime);
   transform: translate(2px, -2px);
 }
+/* Restore About section layout & photo */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9%;
+  align-items: start;
+}
 
+.about-content {
+  max-width: 500px;
+  width: 100%;
+  justify-self: end;
+}
+
+.portrait-about {
+  display: block !important;
+  position: relative;
+  width: 100%;
+  height: 330px;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.portrait-about .portrait-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 65%;
+}
+
+@media (max-width: 600px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-content {
+    justify-self: stretch;
+  }
+
+  .portrait-about {
+    height: 280px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
