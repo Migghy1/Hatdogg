@@ -194,7 +194,7 @@ footer { display:flex; justify-content:space-between; padding:18px 7%; backgroun
   object-position: 62% 75%;
 }
 
-/* Prevent right-side hero copy from clipping */
+
 .hero-copy {
   width: auto;
   max-width: min(220px, 24vw);
@@ -222,64 +222,6 @@ footer { display:flex; justify-content:space-between; padding:18px 7%; backgroun
     height: 44%;
     bottom: 44px;
   }
-}
-
-/* Interactive project cards */
-a.project-card {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  cursor: pointer;
-  transition: transform 0.25s ease;
-}
-
-a.project-card:hover {
-  transform: translateY(-6px);
-}
-
-a.project-card .project-art {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-a.project-card:hover .project-art {
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
-}
-
-a.project-card .mini-window,
-a.project-card .browser-mock,
-a.project-card .idea-shape {
-  transition: transform 0.3s ease;
-}
-
-a.project-card:hover .mini-window {
-  transform: rotate(-2deg) scale(1.04);
-}
-
-a.project-card:hover .browser-mock {
-  transform: rotate(1deg) scale(1.04);
-}
-
-a.project-card:hover .idea-shape {
-  transform: rotate(-4deg) scale(1.05);
-}
-
-a.project-card .project-arrow {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  font-size: 16px;
-  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
-}
-
-a.project-card:hover .project-arrow {
-  background: var(--lime);
-  color: var(--ink);
-  border-color: var(--lime);
-  transform: translate(2px, -2px);
 }
 
 @media (prefers-reduced-motion: reduce) {
