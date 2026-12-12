@@ -149,6 +149,34 @@ footer { display:flex; justify-content:space-between; padding:18px 7%; backgroun
   .social-links { flex-wrap:wrap; margin-top:22px; gap:17px; }
   footer { gap:12px; font-size:8px; }
  .profile-photo { width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 18px; }
+ .portrait { position: relative; overflow: hidden; background: transparent; }
+
+.portrait-halo,
+.portrait-head,
+.portrait-neck,
+.portrait-body,
+.portrait-label {
+    display: none !important;
+}
+
+
+.portrait::before,
+.portrait::after {
+    display: none !important;
+    content: none !important;
+}
+
+
+.portrait-image {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+}
  
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition:none !important; } }
