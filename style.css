@@ -185,7 +185,7 @@ footer { display:flex; justify-content:space-between; padding:18px 7%; backgroun
   width: 100% !important;
   height: 100% !important;
   object-fit: cover !important;
-  object-position: 72% 85% !important;
+  object-position: 70% 80% !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
