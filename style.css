@@ -415,6 +415,12 @@ a.project-card:hover .project-arrow {
     padding: 14px 16px;
   }
 }
+
+.project-grid .project-card:nth-child(4) .project-art {
+  background: #dce0ed;
+  color: #20283f;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
