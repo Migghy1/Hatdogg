@@ -376,7 +376,8 @@ a.project-card:hover .project-arrow {
   color: #f4f6b8;
   font-size: 12px;
   line-height: 1.55;
-  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .hero-card-footer {
